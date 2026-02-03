@@ -10,12 +10,12 @@
 
 ## Features
 
-- 📁 **Template-Based Workflow** - Load mesh.res files from Frosty Editor
-- 🔄 **Non-Destructive Decimation** - Live modifiers for real-time adjustment
-- 🎯 **Transform Prep Tools** - One-click Frostbite coordinate fix
-- 📂 **LOD Collections** - Auto-organize meshes by LOD level
-- ⚙️ **Configurable Presets** - High, Medium, and Aggressive decimation
-- 💾 **Preferences System** - Save your default settings
+- **Template-Based Workflow** - Load mesh.res files from Frosty Editor
+- **Non-Destructive Decimation** - Live modifiers for real-time adjustment
+- **Transform Prep Tools** - One-click Frostbite coordinate fix
+- **LOD Collections** - Auto-organize meshes by LOD level
+- **Configurable Presets** - High, Medium, and Aggressive decimation
+- **Preferences System** - Save your default settings
 
 ---
 
