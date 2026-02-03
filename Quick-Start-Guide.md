@@ -1,8 +1,10 @@
 # Quick Start Guide
 
-This guide walks you through the complete workflow from start to finish.
+
 
 ---
+
+This guide walks you through the complete workflow from start to finish.
 
 ## Overview
 
@@ -49,7 +51,7 @@ If your mesh has an armature:
 2. Go to **Tools** tab
 3. Click **Full Transform Prep**
 
-This fixes the coordinate system for Frostbite.
+This fixes the coordinate system for Frostbite. See [[Transform-Prep]] for details.
 
 ---
 
@@ -95,12 +97,8 @@ Your source mesh becomes LOD0, and LOD1-5 are created with decimation.
 
 ## Step 8: Convert & Import
 
-Use FrostMeshy to convert the FBX to Frostbite format, then import back into Frosty Editor.
+Convert the FBX to Frostbite format and import back into Frosty Editor.
 
 ---
 
-## Next Steps
 
-- [[Template-Tab]] - Detailed template options
-- [[Generate-Tab]] - Fine-tuning LOD generation
-- [[Troubleshooting]] - Common issues

@@ -3,10 +3,10 @@
 ## General
 
 ### What games does this work with?
-Any Frostbite engine game that FrostMeshy supports, primarily Star Wars Battlefront II, but potentially others like Battlefield, FIFA, etc.
+Frostbite engine games, primarily Star Wars Battlefront II, but potentially others like Battlefield, FIFA, etc.
 
-### Do I still need FrostMeshy?
-Yes, currently. Frosty Mesh Tools handles the Blender side (LOD generation, transforms, export). FrostMeshy handles the conversion to Frostbite format.
+### What does this addon do?
+Frosty Mesh Tools handles the Blender side of mesh modding: LOD generation, transform preparation, and FBX export. You'll still need additional tools to convert and import back into Frosty Editor.
 
 ### Can I use this for props/vehicles, not just characters?
 Yes! The workflow is the same. You may not need Transform Prep for simple props.
@@ -45,10 +45,10 @@ Yes! The decimation is non-destructive (live modifiers) until you click "Apply A
 ## Troubleshooting
 
 ### Why does my mesh look correct in Blender but wrong in-game?
-Run **Full Transform Prep** before generating LODs. This fixes the coordinate system difference.
+Run **Full Transform Prep** before generating LODs. See [[Transform-Prep]].
 
 ### Why are some LODs missing polygons/broken?
-Try a less aggressive preset, or use a different decimation method. Some meshes don't decimate well.
+Try a less aggressive preset, or use a different decimation method. See [[Decimation-Presets]].
 
 ### The addon doesn't see my template files
 Check that:
